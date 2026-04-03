@@ -1,0 +1,10 @@
+﻿// LINGUAGO - EARTH GLOBE BACKGROUND
+const GlobeBG = (() => {
+  const LANG_PINS = {
+    en: { lon: -0.1,  lat: 51.5,  label: 'English',  flag: '\uD83C\uDDEC\uD83C\uDDE7', color: '#60a5fa' },
+    fr: { lon: 2.3,   lat: 48.9,  label: 'Francais', flag: '\uD83C\uDDEB\uD83C\uDDF7', color: '#f87171' },
+    es: { lon: -3.7,  lat: 40.4,  label: 'Espanol',  flag: '\uD83C\uDDEA\uD83C\uDDF8', color: '#fbbf24' },
+    de: { lon: 13.4,  lat: 52.5,  label: 'Deutsch',  flag: '\uD83C\uDDE9\uD83C\uDDEA', color: '#34d399' },
+    pl: { lon: 21.0,  lat: 52.2,  label: 'Polski',   flag: '\uD83C\uDDF5\uD83C\uDDF1', color: '#f472b6' },
+    cs: { lon: 14.4,  lat: 50.1,  label: 'Cestina',  flag: '\uD83C\uDDE8\uD83C\uDDFF', color: '#a78bfa' },
+  };
